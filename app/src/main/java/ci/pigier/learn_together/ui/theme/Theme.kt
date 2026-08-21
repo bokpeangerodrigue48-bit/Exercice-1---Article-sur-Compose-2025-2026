@@ -54,5 +54,6 @@ fun Learn_togetherTheme(
         colorScheme = colorScheme,
         typography = Typography,
         content = content
+
     )
 }

@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
@@ -72,14 +73,16 @@ fun GreetingText(
         Text(
             text = paragraph1,
             textAlign = TextAlign.Justify,
-            modifier = Modifier.padding(start = 16.dp, end = 16.dp)
+            modifier = Modifier.padding(start = 16.dp, end = 16.dp),
+                    style = LocalTextStyle.current.copy(letterSpacing = 0.sp)
 
         )
         // 4- Troisième Text : police par défaut, padding 16dp (haut, bas, début, fin), alignement Justify
         Text(
             text = paragraph2,
             textAlign = TextAlign.Justify,
-            modifier = Modifier.padding(16.dp)
+            modifier = Modifier.padding(16.dp),
+            style = LocalTextStyle.current.copy(letterSpacing = 0.sp)
         )
     }
 }
