@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">learn_together</string>
+    <string name="titre_text">Jetpack Compose tutorial</string>
+    <string name="paragraph1_text">Jetpack Compose is a modern toolkit for building native Android UI. Compose \nsimplifies and accelerates UI development on Android with less code, \npowerful tools, and intuitive Kotlin APIs.</string>
+    <string name="paragraph2_text">In this tutorial, you build a simple UI component with declarative functions. \nYou call Compose functions to say what elements you want and the Compose \ncompiler does the rest. Compose is built around Composable functions. These\nfunctions let you define yor app\\\'s UI programmatically because they let you\ndescribe how it should look and provide data dependencies, rather than focus \non the process of the UI\\\'s construction, such as initializing an element and \nthen attaching it to a parent. To create a Composable function, you add the \n@Composable annotation to the function name.</string>
+</resources>
